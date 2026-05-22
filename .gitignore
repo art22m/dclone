@@ -27,3 +27,4 @@ go.work
 *.log
 
 /main
+dist/
